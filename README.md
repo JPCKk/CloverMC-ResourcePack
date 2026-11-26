@@ -1,238 +1,426 @@
-CloverMC Resource Pack
+# 🍀 CloverMC — Official Resource Pack
 
-Resource Pack oficial do CloverMC, criado para fornecer os recursos visuais e sonoros utilizados pelos sistemas e plugins customizados do servidor.
+![Java Edition](https://img.shields.io/badge/Minecraft-Java%20Edition-538D22?style=for-the-badge)
+![Bedrock Edition](https://img.shields.io/badge/Minecraft-Bedrock%20Edition-367DC5?style=for-the-badge)
+![Java Pack](https://img.shields.io/badge/Java%20Pack-v2.9.7-538D22?style=for-the-badge)
+![Bedrock Pack](https://img.shields.io/badge/Bedrock%20Pack-v1.19-367DC5?style=for-the-badge)
 
-Este pack não é apenas uma alteração visual do Minecraft vanilla. Ele funciona em conjunto com plugins próprios do CloverMC para adicionar itens customizados, equipamentos de dungeons, runas, criaturas especiais, música, meteoritos e o sistema de companheiros sem exigir mods no cliente.
+## 📖 Sobre o projeto
 
-🍀 CloverCompanions
+O **CloverMC Resource Pack** é o pacote oficial de recursos visuais e sonoros do servidor CloverMC, desenvolvido especialmente para acompanhar seus sistemas, plugins e mecânicas exclusivas.
 
-Inclui a textura oficial da Clover Capsule, utilizada pelo sistema de companheiros do servidor.
+Mais do que uma modificação visual do Minecraft vanilla, o projeto expande a experiência do jogo através de equipamentos especiais, armas lendárias, criaturas personalizadas, dungeons, runas, companheiros, música ambiente e interfaces customizadas.
 
-A cápsula é um item customizado 2D usado para acessar, registrar, guardar e invocar os pets do jogador.
+Todo o conteúdo é integrado aos sistemas do servidor, sem exigir a instalação de mods pelos jogadores.
 
-Item Model:
-clovermc:companions/clover_capsule
+---
 
-O sistema CloverCompanions utiliza a cápsula após o jogador desbloquear a habilidade de registrar companheiros através da missão do Guardião dos Companheiros.
+## 🌐 Compatibilidade
 
-🗿 Runas do CloverDungeons
+O CloverMC disponibiliza duas versões do seu Resource Pack, permitindo que jogadores de diferentes plataformas tenham acesso aos recursos personalizados do servidor.
 
-O pack possui texturas próprias para as runas utilizadas pelo sistema de dungeons.
+| Plataforma | Versão do pacote |
+|---|---|
+| Minecraft Java Edition | v2.9.7 |
+| Minecraft Bedrock Edition | v1.19 |
 
-As runas aparecem como pedras escuras em pixel art, cada uma com um símbolo entalhado e brilhante correspondente à sua habilidade.
+A edição Bedrock foi desenvolvida e adaptada especialmente para a integração com **Geyser e Floodgate**, incluindo modelos, texturas, equipamentos e recursos sonoros próprios.
 
-Runas atualmente incluídas:
+Alguns modelos possuem ajustes exclusivos de posição, rotação e empunhadura para respeitar as diferenças de renderização entre as duas edições.
 
-Runa do Mineiro
+---
 
-Runa da Experiência
+## ✨ Principais recursos
 
-Runa do Caçador
+- Armas e equipamentos exclusivos.
+- Modelos tridimensionais personalizados.
+- Armaduras com texturas de inventário e corpo.
+- Runas com habilidades especiais.
+- Equipamentos exclusivos de dungeons.
+- Relíquias lendárias.
+- Criaturas personalizadas.
+- Sistema visual de companheiros.
+- Sinalizadores de proteção contra meteoritos.
+- Ícones personalizados da loja.
+- Música ambiente com 33 faixas.
+- Compatibilidade com Java e Bedrock.
+- Integração com os plugins próprios do CloverMC.
 
-Runa Vampírica
+---
 
-Runa do Guardião
+## ⚔️ Arsenal Antigo
 
-Runa do Viajante
+O Arsenal Antigo reúne **29 armas especiais de netherita**, cada uma com sua própria identidade visual.
 
-Runa da Sobrevivência
+A coleção inclui diferentes estilos de armas, texturas, modelos e empunhaduras, ampliando a variedade de equipamentos disponíveis no servidor.
 
-Runa do Salto
+Entre os equipamentos estão:
 
-Runa da Reflexão
+- Winter's Grasp
+- Dark Ivory Voulge
+- Espadas especiais
+- Arcos personalizados
+- Lanças e armas de haste
+- Machado e demais armas especiais da coleção
 
-Runa do Berserker
+O Winter's Grasp possui modelos correspondentes aos diferentes estágios de tensionamento da corda, enquanto a Dark Ivory Voulge conta com adaptações para a empunhadura de lanças no Bedrock.
 
-Runa do Caminhante de Magma
+Os equipamentos podem ser obtidos através da Caixa Arsenal Antigo, de acordo com os sistemas de recompensas do servidor.
 
-Também existem IDs alternativos para a Runa do Explorador/Viajante para manter compatibilidade entre diferentes configurações:
+---
 
-traveler
-traveller
-explorer
-explorador
+## 🏆 CloverRelics
 
-🏰 Torre dos Bandidos
+O Resource Pack fornece os recursos visuais utilizados pelo sistema de relíquias lendárias do CloverMC.
 
-O Resource Pack fornece os equipamentos visuais utilizados na dungeon Torre dos Bandidos.
+Esses equipamentos fazem parte de uma jornada narrativa envolvendo Alyssa, desafios especiais, portais, chefes e recompensas exclusivas.
 
-Set de Bandido
+### Recursos incluídos
 
-Capuz
+- Armas lendárias.
+- Armaduras góticas.
+- Elytras especiais.
+- Equipamentos exclusivos de missão.
+- Marreta de Alyssa.
 
-Casaco
+A **Marreta de Alyssa** possui um modelo tridimensional próprio, com detalhes personalizados e transformações específicas para visualização em primeira e terceira pessoa.
 
-Calças
+Os atributos, encantamentos, habilidades, requisitos de obtenção e progressão das relíquias são controlados pelos sistemas do servidor.
 
-Botas
+---
 
-Espada de Bandido
+## 🗿 CloverDungeons — Runas
 
-Set do Capitão Bandido
+As runas são itens especiais utilizados pelo sistema de dungeons e habilidades do CloverMC.
 
-Elmo
+Cada runa possui uma textura exclusiva em pixel art, representada por uma pedra escura com um símbolo entalhado e brilhante.
 
-Peitoral
+| Runa |
+|---|
+| Runa do Mineiro |
+| Runa da Experiência |
+| Runa do Caçador |
+| Runa Vampírica |
+| Runa do Guardião |
+| Runa do Viajante |
+| Runa da Sobrevivência |
+| Runa do Salto |
+| Runa da Reflexão |
+| Runa do Berserker |
+| Runa do Caminhante de Magma |
 
-Calças
+Para preservar a compatibilidade entre diferentes versões e configurações, a Runa do Viajante também possui identificadores alternativos:
 
-Botas
+`traveler` · `traveller` · `explorer` · `explorador`
 
-Espada do Capitão
+---
 
-As armaduras possuem texturas próprias tanto no inventário quanto quando equipadas pelo jogador.
+## 🏰 Dungeon — Torre dos Bandidos
 
-🔥 Forja Infernal
+A Torre dos Bandidos possui uma coleção própria de equipamentos, desenvolvida para representar visualmente os desafios e recompensas da dungeon.
 
-Também estão incluídos os equipamentos especiais da dungeon Forja Infernal.
+### Set de Bandido
 
-Blood Armor
+- Capuz de Bandido
+- Casaco de Bandido
+- Calças de Bandido
+- Botas de Bandido
+- Espada de Bandido
 
-Elmo
+### Set do Capitão Bandido
 
-Peitoral
+- Elmo do Capitão
+- Peitoral do Capitão
+- Calças do Capitão
+- Botas do Capitão
+- Espada do Capitão
 
-Calças
+As armaduras possuem texturas personalizadas tanto no inventário quanto no corpo do jogador.
 
-Botas
+---
 
-Espada de Sangue
+## 🔥 Dungeon — Forja Infernal
 
-Set do Mestre da Forja
+A Forja Infernal apresenta equipamentos com temática sombria e infernal, representando o ambiente e os desafios encontrados na dungeon.
 
-Elmo
+### Blood Armor
 
-Peitoral
+- Elmo de Sangue
+- Peitoral de Sangue
+- Calças de Sangue
+- Botas de Sangue
+- Espada de Sangue
 
-Calças
+### Set do Mestre da Forja
 
-Botas
+- Elmo do Mestre da Forja
+- Peitoral do Mestre da Forja
+- Calças do Mestre da Forja
+- Botas do Mestre da Forja
+- Espada do Mestre da Forja
+- Marreta do Mestre da Forja
 
-Espada do Mestre da Forja
+A Marreta do Mestre da Forja possui modelo exclusivo, incluindo cabo, estrutura metálica e área de impacto diferenciada.
 
-Marreta do Mestre da Forja
+---
 
-A Marreta do Mestre da Forja possui modelo próprio, incluindo cabo, metal e área de impacto diferenciada.
+## 🐾 CloverCompanions
 
-As armaduras também possuem texturas próprias quando utilizadas no corpo do jogador.
+O pacote inclui os recursos visuais utilizados pelo sistema de companheiros do servidor.
 
-👁️ CloverBloodMoon
+### Clover Capsule
 
-O pack contém os modelos e texturas utilizados pelos olhos especiais do CloverBloodMoon.
+A Clover Capsule é um item personalizado utilizado para registrar, acessar, armazenar e invocar os companheiros dos jogadores.
 
-Variantes incluídas:
+**Item Model:** `clovermc:companions/clover_capsule`
 
-Cursed Eye
+O acesso ao sistema é desbloqueado através da missão do Guardião dos Companheiros.
 
-Crimson Eye
+A cápsula mantém uma identidade visual própria, integrada ao universo do CloverMC sem substituir itens vanilla.
 
-Ancient Eye
+---
 
-Eldritch Eye
+## 👁️ CloverBloodMoon
 
-Cada variante possui também sua versão com tentáculos.
+O CloverBloodMoon utiliza criaturas especiais com modelos e texturas de aparência orgânica, desenvolvidos para representar os perigos de seus eventos.
 
-Os modelos utilizam um estilo orgânico/carnal com:
+### Variantes disponíveis
 
-veias;
+| Criatura | Variante com tentáculos |
+|---|---|
+| Cursed Eye | Sim |
+| Crimson Eye | Sim |
+| Ancient Eye | Sim |
+| Eldritch Eye | Sim |
 
-pálpebras;
+Os modelos apresentam detalhes como:
 
-textura de carne;
+- Veias e estruturas orgânicas.
+- Pálpebras.
+- Texturas de carne.
+- Tentáculos.
+- Brilho úmido.
+- Coloração individual para cada variante.
 
-tentáculos;
+A disponibilidade dessas criaturas depende da ativação e configuração do CloverBloodMoon no servidor.
 
-brilho úmido;
+---
 
-cores próprias para cada variante.
+## ☄️ CloverMeteoritos
 
-Esses recursos são utilizados pelo plugin CloverBloodMoon para representar visualmente suas criaturas e eventos especiais.
+O Resource Pack inclui o modelo exclusivo do **Sinalizador Anti-Meteorito**, utilizado para proteger regiões contra impactos de meteoritos.
 
-☄️ CloverMeteoritos
+**Item Model:** `clovermeteoritos:anti_meteor_signalizer`
 
-O pack inclui o modelo visual do Sinalizador Anti-Meteorito, utilizado pelo sistema de proteção do CloverMeteoritos.
+O sinalizador possui o formato de uma tocha especial, com haste de madeira e topo cúbico verde e branco, preservando a estética do Minecraft.
 
-O sinalizador possui o formato de uma tocha especial, com haste de madeira e topo cúbico verde e branco, mantendo o estilo visual do Minecraft.
+Os jogadores utilizam quatro sinalizadores posicionados nos extremos de uma área para delimitar uma região protegida.
 
-Item Model:
-clovermeteoritos:anti_meteor_signalizer
+O modelo não substitui as tochas vanilla. A identificação dos sinalizadores, validação das posições e proteção da região são controladas pelo CloverMeteoritos.
 
-Os Sinalizadores Anti-Meteorito são utilizados em conjuntos de 4 unidades. Os jogadores posicionam os quatro sinalizadores nos extremos de uma área para delimitá-la como uma região protegida contra impactos de meteoritos.
+---
 
-O modelo customizado é exclusivo do sinalizador e não substitui as tochas vanilla do Minecraft. A identificação, validação das quatro posições e proteção da região são controladas pelo plugin CloverMeteoritos.
+## 🛒 Loja CloverMC
 
-🎵 Música do Lobby
+O pacote fornece recursos visuais personalizados para a interface da loja oficial do servidor.
 
-O Resource Pack contém a música personalizada utilizada no lobby do CloverMC.
+Entre os elementos disponíveis estão:
 
-Evento de áudio:
+- Ícones de Coins.
+- Chaves de Mystery Boxes.
+- Chave do Arsenal Antigo.
+- Ícones de categorias.
+- Equipamentos especiais.
+- Recursos visuais utilizados nos menus de compra.
 
-clovermc:music.lobby
+Esses elementos ajudam a diferenciar os produtos e manter uma identidade visual consistente entre os jogadores Java e Bedrock.
 
-O arquivo é carregado como música em streaming para ser controlado pelos sistemas do servidor.
+O Resource Pack não processa compras, pagamentos ou transações. Essas funcionalidades são responsabilidade dos sistemas do servidor.
 
-⚔️ Equipamentos customizados
+---
 
-O pack inclui suporte visual para os equipamentos especiais utilizados pelos sistemas CloverMC através de:
+## 🎵 CloverRadio — Música ambiente
 
-modelos customizados de itens;
+O CloverRadio é o sistema responsável pela reprodução de músicas personalizadas no lobby do CloverMC.
 
-texturas de inventário;
+Atualmente, os Resource Packs possuem uma biblioteca de **33 faixas**, inspirada em diferentes gerações e franquias dos videogames.
 
-texturas de armaduras equipadas;
+### Biblioteca musical
 
-modelos de armas;
+| Jogo / Franquia | Música |
+|---|---|
+| The Sims | Arch of the Sim |
+| The Sims | Building Mode 1 |
+| The Sims | Buy Mode 2 |
+| God Hand | Big Hit |
+| God Hand | Sultry Night |
+| Persona 4 | Heartbeat, Heartbreak |
+| Persona 4 | Signs of Love |
+| Persona 4 | Your Affection — Instrumental |
+| Digimon | Magami Online Center |
+| Digimon World 3 | Main Lobby |
+| Digimon World 3 | Save Menu |
+| Winning Eleven 2000 | Main Menu |
+| Super Mario RPG | Beware the Forest's Mushrooms |
+| Bully | Main Theme |
+| Super Mario Sunshine | Delfino Plaza |
+| Diablo | Tristram Village |
+| Donkey Kong Country | Aquatic Ambience |
+| Donkey Kong Country 2 | Stickerbush Symphony |
+| Castlevania: Symphony of the Night | Dracula Castle |
+| Castlevania: Symphony of the Night | Master Librarian |
+| The Legend of Zelda: Ocarina of Time | Gerudo Valley |
+| Grand Theft Auto III | Main Theme |
+| Grand Theft Auto: San Andreas | Main Theme |
+| Street Fighter II | Guile's Theme |
+| Katamari Damacy | The Moon and the Prince |
+| Mega Man X4 | Web Spider Stage |
+| Nintendo Wii | Mii Channel |
+| Nintendo Wii | Shop Channel |
+| Resident Evil: Dead Aim | Introduction |
+| Resident Evil: Dead Aim | Save Room |
+| Super Mario Kart | Rainbow Road |
+| Yakuza | Funk Goes On |
+| Yakuza | Scarlet Scar |
 
-Item Models do Minecraft;
+### Características do sistema
 
-equipamentos customizados das dungeons.
+- Reprodução automática no lobby.
+- Playlist aleatória.
+- Controle individual da reprodução.
+- Sistema de duração por faixa.
+- Ciclos de reprodução sem repetições consecutivas.
+- Arquivos de áudio no formato OGG Vorbis.
+- Carregamento de áudio por streaming local.
+- Registros sonoros específicos para Java e Bedrock.
+- Reprodução sem necessidade de navegador externo.
 
-Os atributos, dano, defesa, habilidades e funcionamento desses itens são controlados pelos plugins do servidor. O Resource Pack é responsável principalmente pela parte visual e sonora.
+A seleção e reprodução das músicas são controladas pelo plugin CloverRadio.
 
-🎨 Recursos adicionais
+---
 
-O pacote também mantém diversos assets utilizados como base ou compatibilidade para equipamentos customizados, incluindo recursos originalmente adaptados do conjunto Ultimate Armors.
+## 🎨 Recursos visuais adicionais
 
-Entre eles existem texturas e modelos para diferentes materiais, armaduras, armas, minérios e blocos especiais.
+O pacote também mantém diversos assets utilizados como base, suporte ou compatibilidade para os sistemas do CloverMC.
 
-Nem todos esses assets representam conteúdo atualmente obtível no servidor; alguns permanecem no pack como recursos de suporte, compatibilidade ou base para sistemas customizados do CloverMC.
+Esses recursos incluem:
 
-🔧 Integração com o servidor
+- Armaduras.
+- Armas.
+- Ferramentas.
+- Minérios.
+- Materiais especiais.
+- Blocos personalizados.
+- Texturas de inventário.
+- Modelos tridimensionais.
+- Assets adaptados do conjunto Ultimate Armors.
 
-O pack foi preparado para trabalhar em conjunto com sistemas como:
+Nem todos os recursos presentes no pacote representam conteúdos atualmente disponíveis para obtenção no servidor.
 
-CloverCompanions
+Alguns são mantidos para compatibilidade, desenvolvimento e futuras expansões.
 
-CloverDungeons
+---
 
-CloverBloodMoon
+## 🔧 Integração com os sistemas CloverMC
 
-CloverMeteoritos
+| Sistema | Responsabilidade |
+|---|---|
+| CloverCore | Sistemas centrais e recursos da loja |
+| CloverSurvival | Integração com o mundo de sobrevivência |
+| CloverDungeons | Dungeons, equipamentos e runas |
+| CloverRelics | Relíquias e equipamentos lendários |
+| CloverCompanions | Companheiros e Clover Capsule |
+| CloverMeteoritos | Meteoritos e sinalizadores |
+| CloverBloodMoon | Criaturas e eventos especiais |
+| CloverRadio | Música ambiente e playlists |
+| Geyser | Compatibilidade com Minecraft Bedrock |
+| Floodgate | Integração de jogadores Bedrock |
 
-sistemas de itens customizados do CloverMC
+O Resource Pack é responsável pela representação visual e sonora desses sistemas.
 
-equipamentos e sets especiais
+Mecânicas de jogo, atributos, habilidades, progressão, economia e demais funcionalidades são controladas pelo servidor.
 
-música personalizada do lobby
+---
 
-Todo o conteúdo é entregue através do Resource Pack padrão do Minecraft, portanto os jogadores não precisam instalar mods para visualizar os recursos customizados do servidor.
+## 📁 Namespaces
 
-📁 Principais namespaces
+### `clovermc`
 
-clovermc
-Recursos principais do CloverMC, incluindo runas, equipamentos, dungeons, música e CloverCompanions.
+Namespace principal do projeto, responsável pelos recursos de armas, armaduras, runas, equipamentos, dungeons, companheiros e músicas.
 
-cloverbloodmoon
-Modelos e texturas utilizados pelo CloverBloodMoon.
+### `cloverbloodmoon`
 
-clovermeteoritos
-Modelo e texturas do Sinalizador Anti-Meteorito e demais recursos visuais do CloverMeteoritos.
+Modelos e texturas das criaturas especiais utilizadas pelo CloverBloodMoon.
 
-ultimate_armors
-Assets utilizados como base para alguns dos equipamentos adaptados para o CloverMC.
+### `clovermeteoritos`
 
-🍀 Sobre
+Modelos e texturas relacionados ao sistema de meteoritos e seus sinalizadores.
 
-O CloverMC Resource Pack é desenvolvido e adaptado especificamente para acompanhar os sistemas próprios do servidor.
+### `ultimate_armors`
 
-Conforme novos plugins, dungeons, equipamentos e funcionalidades são adicionados ao CloverMC, seus recursos visuais também são incorporados a este pack.
+Recursos utilizados como base ou compatibilidade para determinados equipamentos adaptados ao CloverMC.
+
+---
+
+## 📦 Downloads
+
+As versões oficiais dos Resource Packs são disponibilizadas na seção **Releases** deste repositório.
+
+| Edição | Formato | Versão |
+|---|---|---|
+| Java Edition | `.zip` | v2.9.7 |
+| Bedrock Edition | `.mcpack` | v1.19 |
+
+Os jogadores normalmente recebem o pacote correspondente à sua plataforma automaticamente ao ingressar no servidor.
+
+Não é necessário extrair os arquivos ou instalar mods adicionais.
+
+---
+
+## 🚧 Desenvolvimento contínuo
+
+O CloverMC Resource Pack é um projeto em constante evolução.
+
+Novas atualizações podem incluir:
+
+- Equipamentos exclusivos.
+- Novas dungeons.
+- Armas e armaduras lendárias.
+- Modelos e animações personalizados.
+- Expansões da biblioteca musical.
+- Melhorias de interface.
+- Correções de texturas.
+- Melhorias de compatibilidade entre Java e Bedrock.
+- Otimizações de desempenho e tamanho dos arquivos.
+
+A experiência visual pode apresentar pequenas diferenças entre as edições do Minecraft devido às particularidades de cada plataforma.
+
+---
+
+## © Créditos e direitos autorais
+
+Os recursos desenvolvidos originalmente para o CloverMC fazem parte do projeto do servidor.
+
+Modelos, texturas, músicas e demais materiais provenientes de terceiros pertencem aos seus respectivos criadores e detentores de direitos.
+
+Minecraft é uma marca da Mojang Studios e da Microsoft.
+
+O CloverMC é um projeto independente, sem associação oficial, patrocínio ou aprovação da Mojang Studios ou da Microsoft.
+
+---
+
+## 🍀 Jogue no CloverMC
+
+**Endereço:** `play.clovermc.online`
+
+**Porta:** `26609`
+
+**Plataformas:** Minecraft Java & Bedrock Edition
+
+**Website:** https://clovermc.online/
+
+---
+
+*Desenvolvido especialmente para o universo CloverMC.*
+
+**Uma nova experiência. Um mundo de possibilidades. 🍀**
